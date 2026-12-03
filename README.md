@@ -1,4 +1,4 @@
-## # Hi, I'm Palaka Bhargava 👋
+## Hi, I'm Palaka Bhargava 👋
 
 ### Java Backend Developer | B.Tech CSE Student
 
