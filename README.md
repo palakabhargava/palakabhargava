@@ -37,7 +37,7 @@ I'm looking for opportunities to grow as a **Java Backend Developer** and contri
 ### 🔗 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/palaka-bhargava-venkata-ramudu-51a7023b2)
-- [Portfolio]
+- [Portfolio](https://palaka-bhargava-portfolio.vercel.app/)
 
 <!--
 **palakabhargava/palakabhargava** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
