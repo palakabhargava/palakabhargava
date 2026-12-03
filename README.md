@@ -36,7 +36,7 @@ I'm looking for opportunities to grow as a **Java Backend Developer** and contri
 
 ### 🔗 Connect With Me
 
-- [LinkedIn]
+- [LinkedIn](https://www.linkedin.com/in/palaka-bhargava-venkata-ramudu-51a7023b2)
 - [Portfolio]
 
 <!--
