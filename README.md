@@ -2,24 +2,23 @@
 
 ### Java Backend Developer | B.Tech Computer Science Student
 
-I'm a Computer Science undergraduate focused on **backend development and software engineering**, with an emphasis on Java, Spring Boot, REST APIs, database management, and application development.
+I'm a Computer Science and Engineering undergraduate focused on backend development and building practical software applications.
 
-I have worked on backend-focused projects involving REST API development, database integration, real-time notifications, product management, and application functionality. I also have experience with Python, JavaScript, Node.js, Express.js, and frontend technologies through academic and personal projects.
+My primary technical focus is **Java, Spring Boot, REST APIs, Hibernate, and relational databases**. I also have experience with Python, JavaScript, Node.js, Express.js, and frontend technologies through academic and personal projects.
 
-I'm continuously strengthening my programming, problem-solving, and backend engineering skills while building practical applications.
+I enjoy solving problems, exploring software architecture, and continuously improving my development skills through hands-on projects and learning.
 
 ---
 
-## 🚀 Technical Skills
+## 🛠️ Technical Skills
 
-**Programming Languages**
+### Programming Languages
 - Java
 - Python
 - JavaScript
 - SQL
 
-**Backend Development**
-- Java
+### Backend Development
 - Spring Boot
 - Spring Framework
 - Spring Data JPA
@@ -29,32 +28,32 @@ I'm continuously strengthening my programming, problem-solving, and backend engi
 - Node.js
 - Express.js
 
-**Databases**
+### Databases
 - PostgreSQL
 - MySQL
 - MongoDB
 - Firebase
 - Supabase
 
-**Frontend Technologies**
+### Frontend Development
 - HTML5
 - CSS3
 - React
 - TypeScript
 - Tailwind CSS
 
-**Tools & Development Environment**
+### Tools & Development Environment
 - Git & GitHub
 - IntelliJ IDEA
 - Eclipse
 - Visual Studio Code
 - Postman
-- Maven
+- Apache Maven
 - pgAdmin
 - MySQL Workbench
 - Swagger / OpenAPI
 
-**Additional Technologies & Concepts**
+### Additional Technologies
 - Apache Kafka
 - WebSocket
 - JWT Authentication
@@ -63,98 +62,104 @@ I'm continuously strengthening my programming, problem-solving, and backend engi
 
 ---
 
-## 💻 Major Projects
+## 🚀 Featured Projects
 
 ### 1. RetroScope – Movie Discovery Application
 
 **Status:** Completed and hosted
 
-A full-stack movie discovery application that allows users to explore movies and manage their movie-related activities.
-
-**Technologies:** React, TypeScript, Node.js, Supabase, PostgreSQL
+A full-stack movie discovery application developed using React, TypeScript, Node.js, Supabase, and PostgreSQL.
 
 **Key Features:**
 - User authentication and role-based access.
 - Movie discovery and browsing.
-- User ratings and reviews.
+- Ratings and reviews.
 - Personal watchlists.
 - Administrative functionality.
 
-- 🌐 [Live Application](https://retroscope.vercel.app/)
-- 💻 [GitHub Repository](https://github.com/palakabhargava/retroscope)
+**Technologies:** React, TypeScript, Node.js, Supabase, PostgreSQL.
+
+- [Live Application](https://retroscope.vercel.app/)
+- [GitHub Repository](https://github.com/palakabhargava/retroscope)
 
 ### 2. Real-Time Notification System
 
 **Status:** Backend project completed
 
-A backend-focused notification system designed to process, store, and deliver notifications in real time. It also supports integration with other applications.
-
-**Technologies:** Java 17, Spring Boot, Spring Data JPA, Apache Kafka, WebSocket, PostgreSQL, Springdoc OpenAPI
+A reusable Java backend notification system designed to support application-level notification processing and real-time communication.
 
 **Key Features:**
-- REST API development for notification operations.
 - Notification processing and persistence.
-- Real-time notification delivery using WebSocket.
-- Event-driven notification processing using Kafka.
-- Integration with the ShopSphere application.
-- API documentation using Swagger / OpenAPI.
+- Real-time notification delivery.
+- REST API development.
+- Kafka-based event processing.
+- WebSocket communication.
+- Integration support for applications such as ShopSphere.
 
-💻 [GitHub Repository](https://github.com/palakabhargava/notification-engine)
+**Technologies:** Java 17, Spring Boot, Spring Data JPA, Apache Kafka, WebSocket, PostgreSQL, Springdoc OpenAPI.
+
+- [GitHub Repository](https://github.com/palakabhargava/notification-engine)
 
 ### 3. ShopSphere – E-Commerce Application
 
-**Status:** Under Development
+**Status:** Under development
 
-An e-commerce application being developed with a focus on product management, order management, and application functionality. It also serves as a controlled application environment for testing backend integrations.
+An e-commerce application being developed as a controlled environment for practicing full-stack development, backend functionality, application integration, and testing supporting services.
 
-**Technologies:** Java, Spring Boot, Hibernate, PostgreSQL, React, TypeScript
-
-**Key Features:**
-- Product management.
-- Order management.
-- Product reviews and ratings.
+**Key Modules:**
+- Product Management.
+- Order Management.
+- Product Reviews.
 - Integration with the Real-Time Notification System.
 
-*Source code is not currently publicly available.*
+**Technologies:** Java, Spring Boot, Hibernate, PostgreSQL, React, TypeScript.
+
+Source code is not currently publicly available.
 
 ### 4. Watcher AI – Shopping Intelligence Platform
 
-**Status:** Final-Year Project – Backend Development in Progress
+**Status:** Final-year project – Under development
 
-A shopping intelligence platform being developed with the goal of supporting multiple e-commerce applications.
+A shopping intelligence platform intended to support product monitoring and shopping-related insights across multiple e-commerce applications.
 
-**Technologies:** Java 21, Spring Boot, Spring Security, Spring Data JPA, Hibernate, PostgreSQL, Firebase Admin SDK
-
-**Backend Areas:**
+**Backend Development Areas:**
 - User management and preferences.
 - Product and shopping application management.
 - Product listings and search history.
 - Product reviews and rating summaries.
 - Price history and monitoring.
 - Availability history and monitoring.
-- Alert subscriptions and notifications.
+- Price and availability alert subscriptions.
+- Notification management.
 
-**Development Roadmap:**
-- Backend development and validation.
-- Documentation and project review.
-- AI-based features planned for a later development phase.
+**Technologies:** Java 21, Spring Boot, Spring Security, Spring Data JPA, Hibernate, PostgreSQL, Firebase Admin SDK.
 
-*AI-based features are planned and should not be considered implemented functionality. Source code is not currently publicly available.*
+Backend development is in progress. AI-related features are planned for a subsequent development phase.
+
+Source code is not currently publicly available.
 
 ---
 
 ## 📚 Additional Practice Projects
 
-Completed **10 tutorial-based practice projects** while learning backend and full-stack development.
+Completed **10 tutorial-based practice projects** while learning programming and backend development fundamentals.
 
-My learning progression:
+These projects provided hands-on practice with:
 
-1. **Node.js Fundamentals:** HTTP handling, file systems, asynchronous programming, and backend fundamentals.
-2. **Node.js Backend Development:** CRUD operations, REST APIs, Express.js, MongoDB, and authentication.
-3. **Java & Spring Boot:** Student management, employee management, and registration/login applications.
-4. **Application Development:** Applying concepts learned through practice to larger projects.
+- Node.js fundamentals and HTTP handling.
+- CRUD operations and REST APIs.
+- Express.js and MongoDB.
+- Authentication and protected routes.
+- Java and Spring Boot applications.
+- Student and employee management systems.
 
-💻 [Explore My Practice Repositories](https://github.com/palakabhargava?tab=repositories)
+**Learning Progression:**
+1. Node.js fundamentals and backend development.
+2. REST APIs, CRUD operations, and Express.js.
+3. Java and Spring Boot application development.
+4. Applying learned concepts to larger projects.
+
+[Explore my GitHub repositories](https://github.com/palakabhargava?tab=repositories)
 
 ---
 
@@ -167,30 +172,31 @@ Adikavi Nannaya University
 - Average SGPA across four completed semesters: **8.33/10**
 
 **Diploma – Computer Science and Engineering**  
-KIET Polytechnic  
+Kakinada Institute of Engineering and Technology (KIET)  
 2021 – 2024
 
 - Percentage: **85.45%**
 
 **Secondary School Certificate (SSC)**  
-DAV Public School, Mothugudem  
+DAV Public School, Mothugudem
+
 - CGPA: **9.7/10**
 
 ---
 
 ## 📜 Certifications & Training
 
-- **AWS Academy Graduate – AWS Academy Cloud Foundations** – 45 Hours (2025)
-- **Java Programming Fundamentals** – Infosys Springboard (2024)
-- **Python** – Infosys Springboard (2024)
-- **HTML, CSS & JavaScript** – Infosys Springboard (2025)
-- **Artificial Intelligence** – Saylor Academy (2025)
-- **QT-101: Quantum Foundation and Applied Technologies** – QISE / WISER (2026)
-- **Full Stack GUI and Web Development with Python – Industrial Training** – AIM Technologies (2023–2024)
+- AWS Academy Graduate – AWS Academy Cloud Foundations (45 Hours, 2025).
+- Java Programming Fundamentals – Infosys Springboard (2024).
+- Python – Infosys Springboard (2024).
+- HTML, CSS & JavaScript – Infosys Springboard (2025).
+- Artificial Intelligence – Saylor Academy (2025).
+- QT-101: Quantum Foundation and Applied Technologies – QISE/WISER (2026).
+- Industrial Training – Full Stack GUI and Web Development with Python, AIM Technologies (2023–2024).
 
 ---
 
-## ☁️ Internship Experience
+## 💼 Internship Experience
 
 **AWS Cloud Computing Intern**  
 Adikavi Nannaya University – AWS Academy  
@@ -212,28 +218,29 @@ I am continuously working towards improving my independent coding, debugging, an
 
 ## 🎯 Professional Interests
 
-- Java Backend Development
-- Spring Boot Application Development
-- REST API Design and Development
-- Database Design and Management
-- Backend System Development
-- Software Engineering
-- Data Structures and Algorithms
-- Problem Solving
+- Java Backend Development.
+- Spring Boot Application Development.
+- REST API Design and Development.
+- Database Design and Management.
+- Software Engineering.
+- Problem-Solving and Data Structures & Algorithms.
 
-**Currently Improving:**
-- Java and Spring Boot
-- Backend Engineering
-- REST API Development
-- Database Management and Optimization
-- Software Design and Architecture
-- Data Structures and Algorithms
-
-**Open to:** Java Developer, Java Backend Developer, Backend Developer, Spring Boot Developer, and Software Development Internship opportunities.
+Currently seeking **Java Backend Developer, Java Developer, Backend Developer, Spring Boot Developer, and Software Development Internship opportunities** where I can contribute, learn from practical development experience, and strengthen my engineering skills.
 
 ---
 
-## 🌐 Connect With Me
+## 🌱 Currently Improving
+
+- Java and Spring Boot.
+- Data Structures and Algorithms.
+- Backend engineering practices.
+- REST API design.
+- Database management and optimization.
+- Software architecture and application design.
+
+---
+
+## 🔗 Connect With Me
 
 - **LinkedIn:** [Palaka Bhargava Venkata Ramudu](https://www.linkedin.com/in/palaka-bhargava-venkata-ramudu-51a7023b2)
 - **GitHub:** [palakabhargava](https://github.com/palakabhargava)
@@ -243,7 +250,8 @@ I am continuously working towards improving my independent coding, debugging, an
 ---
 
 ### Languages
-- Telugu – Native Proficiency
+
+- Telugu – Native
 - English – Working Proficiency
 
 ---
