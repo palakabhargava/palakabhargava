@@ -90,82 +90,122 @@ A full-stack OTT-style movie discovery and management application developed to e
 - [Live Application](https://retroscope.vercel.app/)
 - [GitHub Repository](https://github.com/palakabhargava/retroscope)
 
-### 2. Real-Time Notification System
+### 2. Real-Time Notification System – Java Backend Application
 
-**Status:** Backend project completed
+**Status:** Backend implementation completed
 
-A reusable Java backend notification system designed to support application-level notification processing and real-time communication.
+A reusable Java-based backend notification system designed to process application events, manage notification records, and deliver notifications through real-time communication.
 
 **Key Features:**
-- Notification processing and persistence.
-- Real-time notification delivery.
-- REST API development.
+- REST APIs for submitting notification events.
 - Kafka-based event processing.
-- WebSocket communication.
-- Integration support for applications such as ShopSphere.
+- Persistent notification storage using PostgreSQL.
+- Real-time notification delivery using WebSocket.
+- Retrieval of all notifications and unread notifications.
+- Notification statistics and health-monitoring endpoints.
+- API documentation using Swagger / OpenAPI.
+- Docker-based application and infrastructure configuration.
 
-**Technologies:** Java 17, Spring Boot, Spring Data JPA, Apache Kafka, WebSocket, PostgreSQL, Springdoc OpenAPI.
+**Technical Architecture:**
 
-- [GitHub Repository](https://github.com/palakabhargava/notification-engine)
+REST API → Kafka Event Processing → Notification Processing → PostgreSQL Persistence → WebSocket Delivery
+
+**Technologies:** Java 17, Spring Boot 3.5.3, Spring Kafka, Spring WebSocket, Spring Data JPA, PostgreSQL, Springdoc OpenAPI, Docker, Maven.
+
+**Documentation:**
+- Integration Guide
+- Deployment Guide
+- Environment Configuration
+
+**GitHub Repository:** [notification-engine](https://github.com/palakabhargava/notification-engine)
 
 ### 3. ShopSphere – E-Commerce Application
 
 **Status:** Under development
 
-An e-commerce application being developed as a controlled environment for practicing full-stack development, backend functionality, application integration, and testing supporting services.
+A full-stack e-commerce application being developed to explore online shopping workflows, backend service development, database integration, and communication between application modules.
 
 **Key Modules:**
 - Product Management.
 - Order Management.
-- Product Reviews.
-- Integration with the Real-Time Notification System.
+- Product Reviews and Ratings.
+- User and application workflows.
+- Backend API development.
+- Integration exploration with the Real-Time Notification System.
 
-**Technologies:** Java, Spring Boot, Hibernate, PostgreSQL, React, TypeScript.
+**Project Objectives:**
+- Understand the architecture of e-commerce applications.
+- Develop and explore backend services using Java and Spring Boot.
+- Practice relational database design and persistence.
+- Explore communication between independent backend services.
+- Provide a controlled testing environment for Watcher AI's shopping-application integration workflow.
 
-Source code is not currently publicly available.
+**Technologies:** Java, Spring Boot, Spring Data JPA, Hibernate, PostgreSQL, React, TypeScript.
+
+**Source Code:** Not currently publicly available.
 
 ### 4. Watcher AI – Shopping Intelligence Platform
 
-**Status:** Final-year project – Under development
+**Status:** Final Year Project – Backend development in progress
 
-A shopping intelligence platform intended to support product monitoring and shopping-related insights across multiple e-commerce applications.
+An application-agnostic shopping intelligence platform being developed to support product monitoring, shopping-related insights, and alert management across multiple e-commerce applications.
 
-**Backend Development Areas:**
-- User management and preferences.
-- Product and shopping application management.
-- Product listings and search history.
-- Product reviews and rating summaries.
-- Price history and monitoring.
-- Availability history and monitoring.
-- Price and availability alert subscriptions.
-- Notification management.
+The project is designed with a modular backend architecture, with ShopSphere serving as a controlled environment for developing and validating shopping-application integration workflows.
 
-**Technologies:** Java 21, Spring Boot, Spring Security, Spring Data JPA, Hibernate, PostgreSQL, Firebase Admin SDK.
+**Key Backend Modules:**
+- User Management and Preferences.
+- Product and Shopping Application Management.
+- Product Listings and Search History.
+- Product Reviews and Ratings.
+- Review Sentiment Analysis and Product Sentiment Summaries.
+- Price History Recording and Monitoring.
+- Product Availability History and Monitoring.
+- Price and Availability Alert Subscriptions.
+- Notification Management.
 
-Backend development is in progress. AI-related features are planned for a subsequent development phase.
+**Core Capabilities:**
+- Track product price and availability changes.
+- Maintain historical product monitoring records.
+- Manage alert subscription lifecycles.
+- Analyze product reviews and generate sentiment summaries.
+- Support modular integration with shopping applications.
 
-Source code is not currently publicly available.
+**Technical Implementation:**
+- Developed backend modules using Java and Spring Boot.
+- Implemented REST APIs and database persistence using Spring Data JPA and Hibernate.
+- Used PostgreSQL for application data and monitoring history.
+- Integrated Firebase Admin SDK for notification-related functionality.
+- Designed the backend with future integration across multiple shopping applications in mind.
 
----
+**Technologies:** Java 21, Spring Boot, Spring Security, Spring Data JPA, Hibernate, PostgreSQL, Firebase Admin SDK, Maven.
 
+**Development Roadmap:**
+- Core backend functionality and monitoring modules are under development.
+- External e-commerce application integrations are planned for future stages and require authorized access.
+- Further AI-driven shopping intelligence capabilities are planned as subsequent development work.
+
+**Source Code:** Not currently publicly available.
 ## 📚 Additional Practice Projects
 
 Completed **10 tutorial-based practice projects** while learning programming and backend development fundamentals.
 
-These projects provided hands-on practice with:
+These projects provided hands-on exposure to:
 
-- Node.js fundamentals and HTTP handling.
-- CRUD operations and REST APIs.
-- Express.js and MongoDB.
+- Node.js fundamentals and HTTP request handling.
+- CRUD operations and REST API development.
+- Express.js application development.
+- MongoDB database integration.
 - Authentication and protected routes.
-- Java and Spring Boot applications.
-- Student and employee management systems.
+- Java and Spring Boot application development.
+- Basic student and employee management systems.
 
 **Learning Progression:**
-1. Node.js fundamentals and backend development.
-2. REST APIs, CRUD operations, and Express.js.
-3. Java and Spring Boot application development.
-4. Applying learned concepts to larger projects.
+
+1. Programming fundamentals and Node.js backend development.
+2. HTTP handling, CRUD operations, and REST APIs.
+3. Express.js, MongoDB, and authentication workflows.
+4. Java and Spring Boot application development.
+5. Applying learned concepts through larger personal projects.
 
 [Explore my GitHub repositories](https://github.com/palakabhargava?tab=repositories)
 
@@ -173,7 +213,7 @@ These projects provided hands-on practice with:
 
 ## 🎓 Education
 
-**Bachelor of Technology – Computer Science and Engineering**  
+**Bachelor of Technology (B.Tech) – Computer Science and Engineering**  
 Adikavi Nannaya University  
 2024 – 2027 (Expected)
 
@@ -189,18 +229,17 @@ Kakinada Institute of Engineering and Technology (KIET)
 DAV Public School, Mothugudem
 
 - CGPA: **9.7/10**
-
 ---
 
 ## 📜 Certifications & Training
 
-- AWS Academy Graduate – AWS Academy Cloud Foundations (45 Hours, 2025).
-- Java Programming Fundamentals – Infosys Springboard (2024).
-- Python – Infosys Springboard (2024).
-- HTML, CSS & JavaScript – Infosys Springboard (2025).
-- Artificial Intelligence – Saylor Academy (2025).
-- QT-101: Quantum Foundation and Applied Technologies – QISE/WISER (2026).
-- Industrial Training – Full Stack GUI and Web Development with Python, AIM Technologies (2023–2024).
+- **AWS Academy Graduate – AWS Academy Cloud Foundations** — 45 Hours, 2025.
+- **Java Programming Fundamentals** — Infosys Springboard, 2024.
+- **Python** — Infosys Springboard, 2024.
+- **HTML, CSS & JavaScript** — Infosys Springboard, 2025.
+- **Artificial Intelligence** — Saylor Academy, 2025.
+- **QT-101: Quantum Foundation and Applied Technologies** — QISE/WISER, 2026.
+- **Industrial Training – Full Stack GUI and Web Development with Python** — AIM Technologies, 2023–2024.
 
 ---
 
@@ -218,35 +257,35 @@ May 2025 – June 2025
 
 ## 🧑‍💻 Development Approach
 
-I use AI-assisted development tools as learning and implementation aids during project development. My workflow includes understanding generated code, reviewing implementation details, testing application behavior, and learning the underlying concepts.
+I use AI-assisted development tools as learning and implementation aids throughout my project development process.
 
-I am continuously working towards improving my independent coding, debugging, and problem-solving abilities.
+My workflow involves understanding generated code, reviewing file structures and implementation details, testing application behavior, and learning the underlying programming concepts and system architecture.
+
+I am continuously improving my independent coding, debugging, problem-solving, and software development skills through hands-on practice.
 
 ---
 
-## 🎯 Professional Interests
+## 🎯 Professional Interests & Continuous Learning
 
+**Professional Interests:**
 - Java Backend Development.
 - Spring Boot Application Development.
 - REST API Design and Development.
 - Database Design and Management.
-- Software Engineering.
-- Problem-Solving and Data Structures & Algorithms.
+- Backend Architecture and Software Engineering.
+
+**Currently Improving:**
+- Java programming and Spring Boot.
+- Data Structures and Algorithms.
+- Backend engineering practices.
+- REST API development and database optimization.
+- Software architecture and system design.
+- Independent coding, debugging, and problem-solving.
 
 Currently seeking **Java Backend Developer, Java Developer, Backend Developer, Spring Boot Developer, and Software Development Internship opportunities** where I can contribute, learn from practical development experience, and strengthen my engineering skills.
 
 ---
 
-## 🌱 Currently Improving
-
-- Java and Spring Boot.
-- Data Structures and Algorithms.
-- Backend engineering practices.
-- REST API design.
-- Database management and optimization.
-- Software architecture and application design.
-
----
 
 ## 🔗 Connect With Me
 
@@ -257,7 +296,7 @@ Currently seeking **Java Backend Developer, Java Developer, Backend Developer, S
 
 ---
 
-### Languages
+## 🌐 Languages
 
 - Telugu – Native
 - English – Working Proficiency
