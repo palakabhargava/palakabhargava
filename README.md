@@ -62,23 +62,31 @@ I enjoy solving problems, exploring software architecture, and continuously impr
 - Docker Fundamentals
   
 --- 
-## 🚀 Featured Projects
+### 1. RetroScope – Movie Discovery & Management Application
 
-### 1. RetroScope – Movie Discovery Application
+**Status:** Completed and deployed
 
-**Status:** Completed and hosted
-
-A full-stack movie discovery application developed using React, TypeScript, Node.js, Supabase, and PostgreSQL.
+A full-stack OTT-style movie discovery and management application developed to explore how modern movie platforms organize content, manage users, and deliver application features through frontend-backend integration.
 
 **Key Features:**
-- User authentication and role-based access.
-- Movie discovery and browsing.
-- Ratings and reviews.
-- Personal watchlists.
-- Administrative functionality.
+- User authentication and role-based application access.
+- Movie discovery, browsing, and content categorization.
+- Movie ratings and user reviews.
+- Personal watchlist management.
+- Administrative content management.
+- User-focused application interface and navigation.
+- Database integration and API-driven application functionality.
 
-**Technologies:** React, TypeScript, Node.js, Supabase, PostgreSQL.
+**Technical Implementation:**
+- Developed the frontend using React and TypeScript.
+- Integrated Supabase authentication and PostgreSQL database services.
+- Implemented application functionality using backend API endpoints.
+- Explored application routing, data fetching, state management, and responsive UI development.
+- Deployed the application using Vercel.
 
+**Technologies:** React, TypeScript, Node.js, Supabase, PostgreSQL, TanStack Router, TanStack Query, Tailwind CSS, Vercel.
+
+**Links:**
 - [Live Application](https://retroscope.vercel.app/)
 - [GitHub Repository](https://github.com/palakabhargava/retroscope)
 
