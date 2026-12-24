@@ -16,52 +16,52 @@ I enjoy solving problems, exploring software architecture, and continuously impr
 - Java
 - Python
 - JavaScript
+- TypeScript
 - SQL
 
 ### Backend Development
-- Spring Boot
+- Java and Spring Boot
 - Spring Framework
-- Spring Data JPA
-- Hibernate / JPA
+- Spring Data JPA and Hibernate
 - REST API Development
 - Spring Security
-- Node.js
-- Express.js
+- Node.js and Express.js
 
-### Databases
+### Databases & Backend Services
 - PostgreSQL
 - MySQL
 - MongoDB
 - Firebase
 - Supabase
 
-### Frontend Development
-- HTML5
-- CSS3
-- React
-- TypeScript
-- Tailwind CSS
-
-### Tools & Development Environment
-- Git & GitHub
-- IntelliJ IDEA
-- Eclipse
-- Visual Studio Code
-- Postman
-- Apache Maven
-- pgAdmin
-- MySQL Workbench
-- Swagger / OpenAPI
-
-### Additional Technologies
+### Backend Architecture & Communication
 - Apache Kafka
 - WebSocket
 - JWT Authentication
+- API Documentation – Swagger / OpenAPI
+
+### Frontend Development
+- React
+- HTML5
+- CSS3
+- TypeScript
+- Tailwind CSS
+
+### Developer Tools
+- Git and GitHub
+- IntelliJ IDEA
+- Eclipse
+- Visual Studio Code
+- Apache Maven
+- Postman
+- pgAdmin
+- MySQL Workbench
+
+### Cloud & DevOps Fundamentals
 - AWS Fundamentals
 - Docker Fundamentals
-
----
-
+  
+--- 
 ## 🚀 Featured Projects
 
 ### 1. RetroScope – Movie Discovery Application
