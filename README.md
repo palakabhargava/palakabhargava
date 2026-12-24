@@ -190,6 +190,7 @@ The project is designed with a modular backend architecture, with ShopSphere ser
 - Further AI-driven shopping intelligence capabilities are planned as subsequent development work.
 
 **Source Code:** Not currently publicly available.
+
 ---
 ## 📚 Additional Practice Projects
 
