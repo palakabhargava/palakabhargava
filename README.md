@@ -61,7 +61,10 @@ I enjoy solving problems, exploring software architecture, and continuously impr
 - AWS Fundamentals
 - Docker Fundamentals
   
---- 
+---
+
+## 🚀 Featured Projects
+
 ### 1. RetroScope – Movie Discovery & Management Application
 
 **Status:** Completed and deployed
@@ -89,6 +92,7 @@ A full-stack OTT-style movie discovery and management application developed to e
 **Links:**
 - [Live Application](https://retroscope.vercel.app/)
 - [GitHub Repository](https://github.com/palakabhargava/retroscope)
+--- 
 
 ### 2. Real-Time Notification System – Java Backend Application
 
@@ -144,6 +148,7 @@ A full-stack e-commerce application being developed to explore online shopping w
 
 **Source Code:** Not currently publicly available.
 
+---
 ### 4. Watcher AI – Shopping Intelligence Platform
 
 **Status:** Final Year Project – Backend development in progress
@@ -185,6 +190,7 @@ The project is designed with a modular backend architecture, with ShopSphere ser
 - Further AI-driven shopping intelligence capabilities are planned as subsequent development work.
 
 **Source Code:** Not currently publicly available.
+---
 ## 📚 Additional Practice Projects
 
 Completed **10 tutorial-based practice projects** while learning programming and backend development fundamentals.
